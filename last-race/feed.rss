@@ -4,15 +4,15 @@
   <title>We Don&#x27;t Have to Finish the Last Race</title>
   <link>https://uncomposed.github.io/listen/last-race/</link>
   <language>en-us</language>
-  <description>An essay by Cole Miller, read by a synthetic voice (Kokoro, voice am_michael).</description>
+  <description>An essay by Cole Miller, read by a synthetic clone of the author's voice (Chatterbox, watermarked).</description>
   <itunes:author>Cole Miller</itunes:author>
   <item>
     <title>We Don&#x27;t Have to Finish the Last Race</title>
-    <description>Read by a synthetic voice (Kokoro). Footnotes and links are left out of the audio.</description>
-    <enclosure url="https://uncomposed.github.io/listen/last-race/last-race.mp3" length="7420341" type="audio/mpeg"/>
+    <description>Read by a synthetic clone of the author's voice (Chatterbox, watermarked), not a recording. Footnotes and links are left out of the audio.</description>
+    <enclosure url="https://uncomposed.github.io/listen/last-race/last-race.mp3" length="10147509" type="audio/mpeg"/>
     <guid isPermaLink="false">last-race</guid>
-    <pubDate>Sat, 05 Dec 2026 20:35:51 GMT</pubDate>
-    <itunes:duration>927</itunes:duration>
+    <pubDate>Sun, 06 Dec 2026 14:03:34 GMT</pubDate>
+    <itunes:duration>846</itunes:duration>
   </item>
 </channel>
 </rss>
