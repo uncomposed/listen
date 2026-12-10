@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>The Emmett Report, from AI Cole</title>
+  <link>https://uncomposed.github.io/listen/x/ddec2bb508/</link>
+  <language>en-us</language>
+  <description>A progress report on Emmett&#x27;s ideas for Spoken Margins, read by AI Cole: a synthetic Chatterbox clone of Cole&#x27;s voice (watermarked), not a recording. Script written by an AI from Cole&#x27;s notes. Real Cole&#x27;s Margins arrive through the share link.</description>
+  <itunes:author>AI Cole</itunes:author>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>The Emmett Report, from AI Cole</title>
+    <link>https://uncomposed.github.io/listen/x/ddec2bb508/</link>
+    <description>A progress report on Emmett&#x27;s ideas for Spoken Margins, read by AI Cole: a synthetic Chatterbox clone of Cole&#x27;s voice (watermarked), not a recording. Script written by an AI from Cole&#x27;s notes. Real Cole&#x27;s Margins arrive through the share link.</description>
+    <enclosure url="https://uncomposed.github.io/listen/x/ddec2bb508/episode.mp3" length="3403421" type="audio/mpeg"/>
+    <podcast:transcript url="https://uncomposed.github.io/listen/x/ddec2bb508/transcript.vtt" type="text/vtt" language="en"/>
+    <podcast:transcript url="https://uncomposed.github.io/listen/x/ddec2bb508/index.html" type="text/html" language="en"/>
+    <guid isPermaLink="false">emmett-report-1-ddec2bb508</guid>
+    <pubDate>Thu, 10 Dec 2026 14:22:16 GMT</pubDate>
+    <itunes:duration>283</itunes:duration>
+  </item>
+</channel>
+</rss>
