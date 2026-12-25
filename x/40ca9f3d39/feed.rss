@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Permission in advance: licenses, for someone who already knows copyright</title>
+  <link>https://uncomposed.github.io/listen/x/40ca9f3d39/</link>
+  <language>en-us</language>
+  <description>An explainer about licenses for someone who already knows copyright. Written by an AI and read by a synthetic Chatterbox clone of Cole Miller&#x27;s voice (watermarked), not a recording. Not legal advice; leans on United States law. Sources are on the episode page.</description>
+  <itunes:author>Cole Miller (synthetic voice)</itunes:author>
+  <item>
+    <title>Permission in advance: licenses, for someone who already knows copyright</title>
+    <link>https://uncomposed.github.io/listen/x/40ca9f3d39/</link>
+    <description>An explainer about licenses for someone who already knows copyright. Written by an AI and read by a synthetic Chatterbox clone of Cole Miller&#x27;s voice (watermarked), not a recording. Not legal advice; leans on United States law. Sources are on the episode page.</description>
+    <enclosure url="https://uncomposed.github.io/listen/x/40ca9f3d39/episode.mp3" length="2041893" type="audio/mpeg"/>
+    <podcast:transcript url="https://uncomposed.github.io/listen/x/40ca9f3d39/transcript.vtt" type="text/vtt" language="en"/>
+    <podcast:transcript url="https://uncomposed.github.io/listen/x/40ca9f3d39/index.html" type="text/html" language="en"/>
+    <guid isPermaLink="false">40ca9f3d39</guid>
+    <pubDate>Fri, 25 Dec 2026 19:14:56 GMT</pubDate>
+    <itunes:duration>313</itunes:duration>
+  </item>
+</channel>
+</rss>
