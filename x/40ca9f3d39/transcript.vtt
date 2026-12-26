@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.680
+Permission in advance: licenses, for someone who already knows copyright
+
+2
+00:00:05.930 --> 00:00:11.103
+This explainer was written by an AI and is read by a synthetic copy of Cole Miller's voice.
+
+3
+00:00:11.353 --> 00:00:14.650
+It is not legal advice, and it leans on United States law.
+
+4
+00:00:15.400 --> 00:00:16.069
+The default.
+
+5
+00:00:16.319 --> 00:00:17.825
+You already know this part.
+
+6
+00:00:18.075 --> 00:00:20.529
+Copyright starts the moment a work is fixed.
+
+7
+00:00:20.779 --> 00:00:23.511
+No registration, no little circle with a C in it.
+
+8
+00:00:23.761 --> 00:00:29.840
+The U S Copyright Office says registration is voluntary, though you need it to sue over a United States work.
+
+9
+00:00:30.590 --> 00:00:33.543
+So putting something online does not give it away.
+
+10
+00:00:33.793 --> 00:00:41.174
+A public project on GitHub with no license lets people look at it and make a copy on GitHub, because the site's terms say so.
+
+11
+00:00:41.424 --> 00:00:43.491
+It does not let them build with it.
+
+12
+00:00:43.741 --> 00:00:50.000
+The site choose a license dot com, which GitHub runs, puts it bluntly: no license means default copyright.
+
+13
+00:00:50.750 --> 00:00:53.890
+Copyright also has limits, and you use them for a living.
+
+14
+00:00:54.140 --> 00:00:56.013
+Facts and ideas are not protected.
+
+15
+00:00:56.263 --> 00:00:57.585
+Your wording of them is.
+
+16
+00:00:57.835 --> 00:01:00.590
+Fair use exists with or without anyone's blessing.
+
+17
+00:01:01.340 --> 00:01:03.299
+A license covers the space in between.
+
+18
+00:01:03.549 --> 00:01:09.220
+It is permission given ahead of time, to people you will never meet, so they don't have to email you and wait.
+
+19
+00:01:09.970 --> 00:01:10.791
+An old picture.
+
+20
+00:01:11.041 --> 00:01:14.981
+Thomas Jefferson wrote about ideas in an 1813 letter to Isaac McPherson.
+
+21
+00:01:15.231 --> 00:01:20.210
+He said that whoever lights a candle from yours gets light without leaving you in the dark.
+
+22
+00:01:20.960 --> 00:01:23.785
+He was talking about ideas, and inventions in particular.
+
+23
+00:01:24.035 --> 00:01:25.918
+He was not talking about your article.
+
+24
+00:01:26.168 --> 00:01:30.231
+Copyright is the law deciding that the way you put something is yours for a while.
+
+25
+00:01:30.481 --> 00:01:35.040
+A license is you choosing how many people may light their candle from it, and on what terms.
+
+26
+00:01:35.790 --> 00:01:38.483
+Writing and pictures: Creative Commons.
+
+27
+00:01:38.733 --> 00:01:44.120
+Creative Commons was founded in 2001 and published its first licenses in 2002.
+
+28
+00:01:44.370 --> 00:01:49.550
+Its phrase is "some rights reserved," a middle ground between all and none.
+
+29
+00:01:50.300 --> 00:01:51.860
+Think of four switches.
+
+30
+00:01:52.610 --> 00:01:54.113
+The first is credit.
+
+31
+00:01:54.363 --> 00:01:55.641
+It is called B Y.
+
+32
+00:01:55.891 --> 00:01:59.650
+People can reuse the work if they say who made it.
+
+33
+00:02:00.400 --> 00:02:02.562
+The second is share alike, or S A.
+
+34
+00:02:02.812 --> 00:02:07.200
+If they adapt your work, their version goes out under the same terms.
+
+35
+00:02:07.950 --> 00:02:10.125
+The third is non-commercial, or N C.
+
+36
+00:02:10.375 --> 00:02:20.890
+The legal text says "not primarily intended for or directed towards commercial advantage or monetary compensation." Read the word "primarily" the way you would in a contract.
+
+37
+00:02:21.140 --> 00:02:22.590
+It leaves room to argue.
+
+38
+00:02:23.340 --> 00:02:25.571
+The fourth is no derivatives, or N D.
+
+39
+00:02:25.821 --> 00:02:29.740
+People can pass it along, but they can't share a changed version.
+
+40
+00:02:30.490 --> 00:02:32.148
+You have seen these at work.
+
+41
+00:02:32.398 --> 00:02:37.432
+The Conversation invites other outlets to republish under credit plus no derivatives.
+
+42
+00:02:37.682 --> 00:02:44.610
+ProPublica's republishing page points to credit, non-commercial and no derivatives, with its own instructions on top.
+
+43
+00:02:45.360 --> 00:02:52.040
+There is also C C zero, which is as close as you can get to giving the whole thing to the public, with no credit required.
+
+44
+00:02:52.790 --> 00:02:53.967
+Software: the recipe.
+
+45
+00:02:54.217 --> 00:02:56.179
+Code usually gets its own licenses.
+
+46
+00:02:56.429 --> 00:03:04.670
+Creative Commons itself recommends against using its licenses on software, because software licenses deal with things like source code and patents.
+
+47
+00:03:05.420 --> 00:03:06.299
+Picture a recipe.
+
+48
+00:03:06.549 --> 00:03:15.700
+A permissive license, such as the M I T license, says: cook it, change it, sell the dish, keep your version secret if you like, but keep my name and this notice with the recipe.
+
+49
+00:03:16.450 --> 00:03:20.877
+A copyleft license, such as the G P L, says: cook it, change it, sell the dish.
+
+50
+00:03:21.127 --> 00:03:26.450
+But if you hand your version of the recipe to others, they get it on the same terms I gave you.
+
+51
+00:03:27.200 --> 00:03:29.073
+Copyleft is share alike for code.
+
+52
+00:03:29.323 --> 00:03:31.140
+The name is a joke on copyright.
+
+53
+00:03:31.390 --> 00:03:37.520
+Richard Stallman traces it to a friend, Don Hopkins, who wrote on a letter, "Copyleft, all rights reversed."
+
+54
+00:03:38.270 --> 00:03:40.025
+Critics have called copyleft viral.
+
+55
+00:03:40.275 --> 00:03:46.190
+Stallman's answer is that it spreads like a spider plant, not like a virus: only when you deliberately take a cutting.
+
+56
+00:03:46.940 --> 00:03:48.268
+What you can't take back.
+
+57
+00:03:48.518 --> 00:03:50.271
+This is the part to slow down on.
+
+58
+00:03:50.521 --> 00:03:54.718
+A Creative Commons license can't be revoked while the person follows its terms.
+
+59
+00:03:54.968 --> 00:03:57.624
+You can stop offering your work that way tomorrow.
+
+60
+00:03:57.874 --> 00:04:01.433
+People who already have it under the license keep their permission.
+
+61
+00:04:01.683 --> 00:04:05.030
+Common open source licenses are generally treated the same way.
+
+62
+00:04:05.780 --> 00:04:09.226
+So a license is less like lending a book and more like printing a correction.
+
+63
+00:04:09.476 --> 00:04:13.100
+You can publish a new one, but you can't reach into every copy already out there.
+
+64
+00:04:13.850 --> 00:04:14.777
+Two related limits.
+
+65
+00:04:15.027 --> 00:04:19.466
+You can only license what you own, so check anything you wrote for an employer or a client.
+
+66
+00:04:19.716 --> 00:04:25.130
+And if other people contribute to your project, their contributions are theirs unless something says otherwise.
+
+67
+00:04:25.880 --> 00:04:26.842
+Three questions.
+
+68
+00:04:27.092 --> 00:04:30.400
+When someone asks which license, ask them three things.
+
+69
+00:04:31.150 --> 00:04:31.334
+One.
+
+70
+00:04:31.584 --> 00:04:32.458
+Do you want credit?
+
+71
+00:04:32.708 --> 00:04:32.892
+Two.
+
+72
+00:04:33.142 --> 00:04:35.673
+If someone improves it, must the improvement stay open?
+
+73
+00:04:35.923 --> 00:04:36.199
+Three.
+
+74
+00:04:36.449 --> 00:04:38.750
+Are you willing to let someone make money from it?
+
+75
+00:04:39.500 --> 00:04:45.508
+For code, know that the third answer is already settled: open source licenses all allow commercial use.
+
+76
+00:04:45.758 --> 00:04:49.900
+If the answer is no, you are choosing something other than open source.
+
+77
+00:04:50.650 --> 00:04:53.732
+The answers point at a license faster than the names do.
+
+78
+00:04:53.982 --> 00:04:59.210
+Then read the actual license, the way you'd read the actual document and not the press release.
+
+79
+00:04:59.960 --> 00:05:01.072
+Where this came from.
+
+80
+00:05:01.322 --> 00:05:03.282
+Sources are listed in the show notes.
+
+81
+00:05:03.532 --> 00:05:04.909
+The candle is Jefferson's.
+
+82
+00:05:05.159 --> 00:05:06.801
+The spider plant is Stallman's.
+
+83
+00:05:07.051 --> 00:05:12.560
+The recipe is a common teaching picture, and the four switches and the correction are this script's own.
